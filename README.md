@@ -29,7 +29,13 @@ This repository holds three things.
 
 ## Using the library
 
-The library is one ES module. Copy [`src/spacer-time.js`](src/spacer-time.js) into a project, or install this repository with npm. It runs in browsers and in Node 18 or later.
+The library is one ES module. Copy [`src/spacer-time.js`](src/spacer-time.js) into a project, or install it from this repository:
+
+```
+npm install github:jfugitt42/spacer-time
+```
+
+It runs in browsers and in Node 18 or later. Installed with npm, it is imported as `'spacer-time'`.
 
 ```html
 <script type="module">
@@ -152,6 +158,7 @@ This runs the library against every row of `test-vectors.json`, and checks its b
 - Version 0.9 is a draft. [Section 11 of the specification](SPEC.md#11-open-decisions-in-this-draft) lists the choices that are not settled, and they may change before 1.0.
 - The live page carries its own copy of the conversion code so that it stays one file. The two copies were compared function by function for this release.
 - Not here yet: finer places than the vipala, a fifth date place, type declarations, and ports to other languages.
+- Questions and corrections are welcome as [issues](https://github.com/jfugitt42/spacer-time/issues).
 
 ## Licence
 
